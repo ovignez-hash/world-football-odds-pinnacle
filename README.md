@@ -82,6 +82,24 @@ Barcelona – Real Madrid, October 25, 2026, kickoff 20:00 UTC, 1–2. Price of 
 | Betfair | 1.44 | Oct 18, 20:03 | 1.53 | Oct 25, 19:50 |
 | Betsson | 1.58 | Oct 25, 19:47 | 1.52 | Oct 25, 19:56 |
 
+## Football Stats & Game Info (free sample)
+
+The `stats_game_info_sample/` folder holds the same 20 matches in the format of another file: **[Football Stats & Game Info](https://sportsdataolivier.gumroad.com/l/iapco?utm_source=github&utm_medium=repo&utm_campaign=football_stats&utm_content=readme_section)**, 201,825 matches from the same 90 competitions, 117 columns. Shots, corners, cards, possession, attacks, fouls and xG of both teams, full time and first half, plus formations, managers, referee, stadium and league position before the match. No odds in it: it uses the same `Match_ID`, so the two files join in one line.
+
+| File | Content |
+|---|---|
+| `stats_game_info_sample/Football_Stats_Game_Info_Sample.csv` | 20 matches, 117 columns, UTF-8 with BOM |
+| `stats_game_info_sample/Football_Goals_Cards_Corners_Sample.csv` | The 365 goals, corners, cards and missed penalties of these matches, with their minute |
+| `stats_game_info_sample/Detailed_Stats_Sample.csv` | The 5 matches of the 13 divisions with detailed statistics, 98 columns |
+| `stats_game_info_sample/Football_Stats_Game_Info_Sample.xlsx` | The matches in Excel, typed |
+
+```python
+import pandas as pd
+odds = pd.read_csv("opening_closing_sample/Football_All_in_One_Opening_Closing_Odds_Sample.csv", dtype={"Match_ID": str})
+stats = pd.read_csv("stats_game_info_sample/Football_Stats_Game_Info_Sample.csv", dtype={"Match_ID": str})
+df = odds.merge(stats[["Match_ID"] + [c for c in stats.columns if c not in odds.columns]], on="Match_ID")
+```
+
 ## Every price move, live odds, corners, stats: custom files
 
 The other files of this repository show what I hold beyond the opening and the closing: every price move before and during the match, corners, line-ups, events, team and minute-by-minute statistics, bookmaker snapshots, on a few matches. They are not part of the opening & closing file: I deliver them as custom files.
@@ -93,6 +111,7 @@ The 5 bookmakers of the file are my own deliberate selection, made to keep it re
 | Path | What it is |
 |---|---|
 | `opening_closing_sample/` | The free 20-match sample of the opening & closing file |
+| `stats_game_info_sample/` | The same 20 matches in the format of the Football Stats & Game Info file |
 | `sample/` | A few matches in the format of my custom files: every price move, live odds, corners, line-ups, events, statistics |
 | `Ultimate_Verify_Before_You_Buy.ipynb` | Notebook on the timestamped data the custom files are cut from (October 2026) |
 
