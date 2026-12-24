@@ -28,7 +28,7 @@ df = pd.read_csv("opening_closing_sample/Football_All_in_One_Opening_Closing_Odd
 |---|---|
 | Matches | 201,825 |
 | Competitions | 90: 72 leagues, 18 international |
-| Prices | 9,338,160, decimal, each with its time (UTC) |
+| Prices | 9,337,764, decimal, each with its time (UTC) |
 | Columns | 142 |
 | Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
@@ -44,10 +44,10 @@ Matches with a closing price, and median time of the first and last 1X2 price be
 
 | Book | From | 1X2 | Over/Under | Handicap | First price | Last price |
 |---|---|---:|---:|---:|---:|---:|
-| Pinnacle | Sep 2018 | 148,022 | 148,247 | 60,176 | 3 days | 4 minutes |
-| Bet365 | Aug 2016 | 194,857 | 194,377 | 194,317 | 5 days | 25 minutes |
-| Unibet | Apr 2017 | 169,187 | 169,815 | – | 45 hours | 1.6 hours |
-| Betfair (Sportsbook) | Nov 2023 | 40,265 | – | – | 6 days | 6 minutes |
+| Pinnacle | Sep 2018 | 148,021 | 148,247 | 60,176 | 3 days | 4 minutes |
+| Bet365 | Aug 2016 | 194,852 | 194,377 | 194,317 | 5 days | 25 minutes |
+| Unibet | Apr 2017 | 169,201 | 169,815 | – | 45 hours | 1.6 hours |
+| Betfair (Sportsbook) | Nov 2023 | 40,125 | – | – | 6 days | 10 minutes |
 | Betsson | Jul 2022 | 76,104 | 64,437 | – | 4 hours | 10 minutes |
 
 ## Said plainly
@@ -58,7 +58,7 @@ Stated up front rather than discovered after paying.
 - Known gaps, with no price or almost none: Pinnacle from August 22 to December 7, 2023; Betfair from October 22, 2024 to September 15, 2025. From late June to August 23, 2026, only Bet365 has prices, without its half-time 1X2. So for the World Cup 2026, Bet365 covers the 104 matches, the four other books only the group stage, in part.
 - The opening is the first price recorded, not always the first one published. Median on the 1X2: Bet365 5 days before kickoff, Pinnacle 3 days, Betfair 6 days, Unibet 45 hours, Betsson 4 hours.
 - One opening and one closing price per market, not every move in between. No live odds.
-- Betfair is the Sportsbook, not the Exchange: 1X2 only. Unibet and Betsson: 1X2 and Over/Under, no handicap.
+- Betfair is the Sportsbook, not the Exchange: 1X2 only. Until December 17, 2025 the source recorded two Betfair price lists one after the other: only the main one, with the better prices, is used. Unibet and Betsson: 1X2 and Over/Under, no handicap.
 - Russia after March 7, 2022 and Belarus after November 28, 2021: Pinnacle only. Unibet has no price for Moldova and North Macedonia, one match for Albania, none for Montenegro after May 2022. Pinnacle has none for Albania from October 29, 2022 to September 11, 2024.
 - Venezuela: no Unibet price from July 16, 2024 to November 9, 2025.
 - Half-time markets: Bet365 only. Over/Under from December 2016 (none from November 2019 to August 2020), 1X2 from January 2018, handicap from August 2020.
