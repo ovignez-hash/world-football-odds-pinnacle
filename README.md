@@ -84,7 +84,7 @@ Barcelona – Real Madrid, October 25, 2026, kickoff 20:00 UTC, 1–2. Price of 
 
 ## Football Stats & Game Info (free sample)
 
-The `stats_game_info_sample/` folder holds the same 20 matches in the format of another file: **[Football Stats & Game Info](https://sportsdataolivier.gumroad.com/l/iapco?utm_source=github&utm_medium=repo&utm_campaign=football_stats&utm_content=readme_section)**, 201,825 matches from the same 90 competitions, 117 columns. Shots, corners, cards, possession, attacks, fouls and xG of both teams, full time and first half, plus formations, managers, referee, stadium and league position before the match. No odds in it: it uses the same `Match_ID`, so the two files join in one line.
+The `stats_game_info_sample/` folder holds the same 20 matches in the format of another file: **[Football Stats & Game Info on Whop](https://whop.com/oliviersportsdata/football-stats-game-info/?utm_source=github&utm_medium=repo&utm_campaign=football_stats&utm_content=whop_readme_section)** (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/iapco?utm_source=github&utm_medium=repo&utm_campaign=football_stats&utm_content=readme_section)), 201,825 matches from the same 90 competitions, 117 columns. Shots, corners, cards, possession, attacks, fouls and xG of both teams, full time and first half, plus formations, managers, referee, stadium and league position before the match. No odds in it: it uses the same `Match_ID`, so the two files join in one line.
 
 | File | Content |
 |---|---|
