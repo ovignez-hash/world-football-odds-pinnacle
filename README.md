@@ -28,7 +28,7 @@ df = pd.read_csv("opening_closing_sample/Football_All_in_One_Opening_Closing_Odd
 |---|---|
 | Matches | 201,825 |
 | Competitions | 90: 72 leagues, 18 international |
-| Prices | 9,338,158, decimal, each with its time (UTC) |
+| Prices | 9,338,160, decimal, each with its time (UTC) |
 | Columns | 142 |
 | Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
